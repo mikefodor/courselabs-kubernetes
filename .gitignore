@@ -4,3 +4,4 @@ tls.crt
 tls.key
 0
 debug.log
+*.DS_Store

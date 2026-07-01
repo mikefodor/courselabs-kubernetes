@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sleep
+  labels:
+    kubernetes.courselabs.co: rbac
+spec:
+  selector:
+    matchLabels:
+      app: sleep
+  template:
+    metadata:
+      labels:
+        app: sleep
+    spec:
+      containers:
+        - name: sleep
+          image: kiamol/ch03-sleep
+          volumeMounts:
+            - name: no-token
+              mountPath: /var/run/secrets/kubernetes.io/serviceaccount/token
+      volumes:
+        - name: no-token
+          emptyDir: {}

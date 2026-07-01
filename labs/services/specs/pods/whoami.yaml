@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: whoami
+  name: mfodor
   labels:
     kubernetes.courselabs.co: services
     app: whoami

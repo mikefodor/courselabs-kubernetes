@@ -31,7 +31,7 @@ data:
 
         location / {
             
-            proxy_pass             http://pi-web-internal;
+            proxy_pass             http://pi-web-np.pi;
             
             proxy_set_header       Host $host;
             proxy_cache            STATIC;

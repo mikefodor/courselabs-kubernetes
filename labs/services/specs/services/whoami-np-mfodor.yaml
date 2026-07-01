@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: whoami-np-mfodor
+  labels:
+    kubernetes.courselabs.co: services
+    app: mfodor
+spec:
+  selector:
+    app: mfodor
+  ports:
+    - name: http
+      port: 8020
+      targetPort: 80
+      nodePort: 30020
+  type: NodePort
