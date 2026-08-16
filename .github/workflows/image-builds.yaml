@@ -5,8 +5,8 @@ on:
     paths:
       - ".github/workflows/image-builds.yaml"
       - "src/**"
-  schedule:
-    - cron: "0 2 * * 6"
+  # schedule:
+  #   - cron: "0 2 * * 6"
 
 jobs:
   docker-builds:
